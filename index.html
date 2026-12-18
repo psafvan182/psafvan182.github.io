@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Safvan P – Aspiring Data Analyst</title>
+<meta name="claude:search" content="Personal portfolio website of Safvan P, a fresher data analyst based in Dubai. Dark, modern single page with an animated bar chart hero, skills, projects, experience and contact links. Similar to a developer or data analyst CV site.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d1220;--surface:#151c2e;--line:#26304a;--text:#e9edf6;--muted:#93a0bb;--accent:#f2b84b;--accent2:#6ea8ff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px);background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.65 "DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+h1,h2,h3{font-family:Sora,"DM Sans",system-ui,sans-serif;line-height:1.15;margin:0}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:980px;margin:0 auto;padding:0 24px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+nav b{font-family:Sora,sans-serif;font-size:18px}
+nav div{display:flex;gap:22px;font-size:15px;color:var(--muted)}
+nav a{text-decoration:none}nav a:hover{color:var(--text)}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:center;padding:72px 0 88px}
+.hero h1{font-size:clamp(44px,8vw,84px);font-weight:800;letter-spacing:-.03em}
+.hero p.lead{font-size:20px;color:var(--muted);max-width:30em;margin:22px 0 30px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 22px;border-radius:10px;font-weight:500;text-decoration:none;border:1px solid var(--line)}
+.btn.main{background:var(--accent);color:#1a1405;border-color:var(--accent)}
+.btn:hover{transform:translateY(-2px)}
+.chart{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px 22px 16px}
+.chart small{color:var(--muted);font-size:13px}
+.bars{display:flex;align-items:flex-end;gap:12px;height:200px;margin:18px 0 8px}
+.bars i{flex:1;background:linear-gradient(var(--accent2),#3a5fa8);border-radius:6px 6px 0 0;height:0;animation:grow 1s cubic-bezier(.2,.8,.2,1) forwards}
+.bars i:nth-child(5){background:linear-gradient(var(--accent),#b8841f)}
+@keyframes grow{to{height:var(--h)}}
+.lbl{display:flex;gap:12px;font-size:12px;color:var(--muted)}.lbl span{flex:1;text-align:center}
+section{padding:64px 0;border-top:1px solid var(--line)}
+h2{font-size:32px;margin-bottom:28px;letter-spacing:-.02em}
+.about{max-width:38em;color:#c6cfe2}
+.skills{display:flex;flex-wrap:wrap;gap:10px}
+.skills span{padding:9px 16px;border:1px solid var(--line);border-radius:999px;background:var(--surface)}
+.skills em{font-style:normal;color:var(--muted);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:26px}
+.card h3{font-size:20px;margin-bottom:8px}
+.card p{margin:0 0 14px;color:#c6cfe2;font-size:16px}
+.tags{font-size:13px;color:var(--accent)}
+.card ul{margin:0 0 14px;padding-left:20px;color:#c6cfe2;font-size:15px}.card li{margin-bottom:4px}
+.card.wide{grid-column:1/-1;border-color:#3a4766}.card .k{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent2);margin:0 0 6px}
+.row{display:flex;justify-content:space-between;gap:20px;padding:18px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border:0}.row b{font-family:Sora,sans-serif;font-weight:500}.row span{color:var(--muted);text-align:right}
+footer{padding:40px 0 56px;color:var(--muted);font-size:14px}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:40px 0 56px}.grid{grid-template-columns:1fr}nav div{gap:14px}.row{flex-direction:column;gap:2px}.row span{text-align:left}}
+@media(prefers-reduced-motion:reduce){.bars i{animation:none;height:var(--h)}.btn:hover{transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><b>Safvan P</b><div><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#background">Background</a><a href="#contact">Contact</a></div></nav>
+
+<header class="hero">
+<div>
+<h1>Safvan P</h1>
+<p class="lead">I’m a fresher data analyst in Dubai. I turn raw CSV files and spreadsheets into clear answers, using Python, Excel and SQL.</p>
+<div class="btns"><a class="btn main" href="#projects">See my projects</a><a class="btn" href="Safvan_P_CV.pdf" target="_blank" rel="noopener">Download CV</a><a class="btn" href="https://github.com/psafvan182" target="_blank" rel="noopener">GitHub</a><a class="btn" href="#contact">Get in touch</a></div>
+</div>
+<div class="chart" aria-label="Sample bar chart">
+<small>Sample data, drawn on load</small>
+<div class="bars"><i style="--h:42%;animation-delay:.1s"></i><i style="--h:68%;animation-delay:.2s"></i><i style="--h:55%;animation-delay:.3s"></i><i style="--h:82%;animation-delay:.4s"></i><i style="--h:100%;animation-delay:.5s"></i><i style="--h:74%;animation-delay:.6s"></i></div>
+<div class="lbl"><span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span></div>
+</div>
+</header>
+
+<section id="about">
+<h2>About</h2>
+<p class="about">I’m from Kerala and graduated with a BCA in 2026 from the University of Calicut. Now I work in Dubai, where I see how a real business runs every day. I enjoy taking messy data, cleaning it, and finding what it says. I’m looking for my first role as a Data Analyst.</p>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<div class="skills"><span>Python</span><span>Excel <em>(SUMIFS, INDEX/MATCH, dashboards)</em></span><span>SQL <em>(MySQL, basic)</em></span><span>Pandas · NumPy · Matplotlib · Seaborn</span><span>Power BI</span><span>Tableau</span><span>Data cleaning</span><span>Data analysis</span><span>Business reporting</span></div>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+<div class="grid">
+<article class="card wide"><div class="k">Featured project</div><h3>Cafeteria Business Management System (Excel)</h3><p>An Excel system for a small food business that tracks daily sales, expenses, purchases, stock and staff payroll. A dashboard shows monthly profit, and formulas check each day’s handwritten total against the calculated one.</p><p><b>Problem:</b> Small cafeterias often keep sales, expenses and staff records on paper or in scattered sheets, so monthly profit is hard to see and mistakes are hard to find.</p><p><b>What I built:</b> one integrated workbook with these parts.</p><ul><li>Daily audit register for MARKET, CASH, CARD and OTHER, with BUSINESS calculated automatically</li><li>Reconciliation that flags days where the handwritten total and the calculated total differ</li><li>Expenses, purchases and suppliers, with outstanding balances and overdue flags</li><li>Stock tracking with automatic closing stock and low-stock alerts</li><li>Staff leave, salary and advances, including half-day leave and partial payments</li><li>Monthly profit and loss, and a dashboard filtered by year and month with KPI cards and a chart</li></ul><p><b>Testing:</b> I checked the totals and sheet links with sample data on a separate copy before using the file.</p><p style="font-size:14px;color:var(--muted)">All figures shown are sample data. Built with AI assistance; I learned how the formulas work by testing and adjusting them.</p><div class="tags">Excel · SUMIFS · INDEX/MATCH · Data validation · Conditional formatting · Sheet protection · Dashboard</div></article>
+<article class="card"><h3>InsightAI: Data Analysis Assistant</h3><p>A Python app that helps business owners analyse their own data without technical skills. Upload a dataset, clean it, explore it, and see the insights in interactive charts.</p><p style="font-size:14px;color:var(--muted)">Dataset upload · Data cleaning · EDA · Interactive visualizations · Machine learning (planned)</p><div class="tags">Python · Streamlit · Pandas · NumPy · Plotly · Scikit-learn</div></article>
+<article class="card"><h3>Netflix Data Analysis</h3><p>Analysed a Netflix dataset of 8,809 records in Excel and Python to explore content distribution and identify trends, and presented the findings through charts and visual summaries.</p><ul><li>6,132 Movies (69.61%) and 2,677 TV Shows (30.39%)</li><li>Compared content distribution across countries</li><li>Explored content categories and release-year trends</li></ul><p style="font-size:14px;color:var(--muted)">Data collection · Cleaning &amp; preparation · Trend analysis · Charts &amp; insights</p><div class="tags">Microsoft Excel · Python · Pandas · NumPy · Data cleaning · Visualization</div></article>
+<article class="card"><h3>Mobi Helper: Python-Based Assistant Tool</h3><p>A Python tool that handles basic user tasks, with input and output operations and logical processing. I used debugging and problem-solving techniques throughout development.</p><div class="tags">Python · Debugging · Problem solving</div></article>
+
+</div>
+</section>
+
+<section id="background">
+<h2>Background</h2>
+<div>
+<div class="row"><b>Manager, Tiza &amp; Co</b><span>Dubai, UAE · Sep 2026 – present</span></div>
+<div class="row"><b>BCA, University of Calicut</b><span>National College of Arts &amp; Science, Puliyavu · 2026</span></div>
+<div class="row"><b>Data Science Training</b><span>Techolas Technologies · Python, data analysis, ML fundamentals</span></div>
+<div class="row"><b>Advanced Excel, Word &amp; PowerPoint</b><span>PGA Course</span></div>
+<div class="row"><b>Kick Start Your ML Journey</b><span>Upcode · Machine learning basics</span></div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p class="about">Hiring for a Junior Data Analyst or Data Analyst role? I’m an immediate joiner and I’d like to hear from you.</p>
+<div class="btns" style="margin-top:20px"><a class="btn main" href="mailto:psafvan182@gmail.com">psafvan182@gmail.com</a><a class="btn" href="Safvan_P_CV.pdf" target="_blank" rel="noopener">View CV (PDF)</a><a class="btn" href="https://www.linkedin.com/in/safvan-p00/" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="https://github.com/psafvan182" target="_blank" rel="noopener">GitHub</a></div>
+</section>
+<footer>© 2026 Safvan P · Dubai, UAE</footer>
+</div>
+</body>
+</html>
